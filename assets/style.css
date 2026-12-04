@@ -1,0 +1,526 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#202b27;--muted:#75817a;--green:#244d3d;--green2:#dce9df;--cream:#f7f8f4;--line:#e4e9e2;--white:#fff}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}.topbar{height:78px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100% - 1160px)/2),5%);gap:25px}.brand{font-weight:700;letter-spacing:2px;color:var(--green);text-decoration:none;font-size:19px}.brand span{display:block;font-size:10px;letter-spacing:.5px;color:var(--muted);font-weight:500;margin-top:3px}.topbar nav{display:flex;gap:26px}.topbar nav a,.section-heading>a{font-size:13px;color:var(--ink);text-decoration:none}.topbar nav a:hover,.section-heading>a:hover{color:var(--green)}.container{max-width:1160px;margin:auto;padding:42px 24px 75px}.hero{background:#e9efe7;min-height:365px;padding:60px 7%;display:flex;align-items:center;justify-content:space-between;border-radius:5px;overflow:hidden}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;color:#66806e;margin:0 0 14px}.hero h1,.page-heading h1,.detail h1,.login h1{font:600 clamp(34px,5vw,55px)/1.12 'Playfair Display',Georgia,serif;margin:0 0 18px}.hero h1 em{color:var(--green);font-weight:500}.hero p:not(.eyebrow){max-width:520px;color:#627067;line-height:1.8;font-size:14px}.hero-mark{width:190px;height:190px;border:1px solid #b9cbbd;border-radius:50%;display:grid;place-items:center;color:#78907d;font:600 55px 'Playfair Display';position:relative;margin-right:7%}.hero-mark span{font:11px 'DM Sans';position:absolute;bottom:43px;letter-spacing:3px}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;background:var(--green);color:#fff!important;padding:13px 21px;text-decoration:none;font:600 12px 'DM Sans';cursor:pointer;border-radius:3px}.btn:hover{background:#18392c}.stats,.admin-stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;margin:24px 0 65px;border:1px solid var(--line)}.stats div,.admin-stats div{padding:22px 28px;border-right:1px solid var(--line)}.stats div:last-child,.admin-stats div:last-child{border:0}.stats strong,.admin-stats strong{display:block;font:600 30px 'Playfair Display';color:var(--green)}.stats span,.admin-stats span{font-size:11px;color:var(--muted)}.section-heading{display:flex;align-items:end;justify-content:space-between;margin:0 0 20px}.section-heading h2,.page-heading h2{font:600 29px 'Playfair Display';margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.species-card{background:#fff;border:1px solid var(--line);text-decoration:none;color:inherit;transition:.2s}.species-card:hover{transform:translateY(-3px);box-shadow:0 10px 25px #203a2810}.species-image{height:190px;background:#e8eee8;display:grid;place-items:center;color:#84958a;font-size:10px;letter-spacing:2px;overflow:hidden}.species-image img{width:100%;height:100%;object-fit:cover}.card-body{padding:18px}.card-body h3{font:600 20px 'Playfair Display';margin:9px 0 5px}.card-body i,.scientific{font-size:12px;color:#718078}.card-top{display:flex;justify-content:space-between;align-items:center}.tag,.pills span{font-size:10px;padding:5px 8px;background:var(--green2);color:var(--green);border-radius:2px}.muted{color:var(--muted)}.small{font-size:11px}.notice{margin-top:22px;font-size:11px;color:var(--muted);line-height:1.6}.page-heading{margin:8px 0 30px}.page-heading h1{font-size:42px}.page-heading>p:last-child{color:var(--muted);font-size:13px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto auto;gap:9px;background:#fff;padding:15px;border:1px solid var(--line)}input,select,textarea{width:100%;padding:12px;border:1px solid #dce3dc;background:#fff;font:13px 'DM Sans';color:var(--ink);border-radius:2px}label{font-size:11px;font-weight:600;display:block;margin-bottom:7px}.filters .btn{padding:0 17px}.reset{align-self:center;color:var(--muted);font-size:12px;text-decoration:none;padding:8px}.result-count{font-size:11px;color:var(--muted);margin:20px 0}.empty{background:#fff;padding:35px;text-align:center;color:var(--muted)}.back{color:var(--green);font-size:12px;text-decoration:none}.detail{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;margin-top:25px;align-items:start}.detail-image{min-height:390px;background:#e8eee8;display:grid;place-items:center;text-align:center;color:#829287;letter-spacing:2px;font-size:11px}.detail-image img{width:100%;max-height:560px;object-fit:cover}.detail h1{font-size:43px;margin-bottom:8px}.detail h2{font:600 20px 'Playfair Display';margin:28px 0 8px}.detail-content>p{font-size:13px;line-height:1.8;color:#65736a}.pills{display:flex;gap:8px;margin:20px 0}.detail dl{display:grid;grid-template-columns:145px 1fr;gap:13px;font-size:12px;border-top:1px solid var(--line);padding-top:18px}.detail dt{font-weight:700}.detail dd{margin:0;color:#65736a}.detail a{color:var(--green)}footer{border-top:1px solid var(--line);padding:25px 5%;text-align:center;color:#607067;font-size:11px;background:#fff}footer span{display:block;margin-top:6px;color:#929c95}.login-wrap{min-height:60vh;display:grid;place-items:center}.panel{background:#fff;border:1px solid var(--line);padding:30px}.login{width:min(420px,100%)}.login h1{font-size:34px}.login label{margin-top:17px}.login .btn{width:100%;margin-top:20px}.error{background:#fff0ef;color:#a53a31;padding:12px;font-size:12px}.editor{padding:28px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-grid .full{grid-column:1/-1}.form-grid textarea{resize:vertical}.check-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.check{font-weight:400;display:flex;align-items:center;gap:6px}.check input{width:auto}.form-actions{display:flex;align-items:center;margin-top:25px;gap:12px}.admin-stats{grid-template-columns:repeat(2,1fr);margin:25px 0 40px}.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:14px;border-bottom:1px solid var(--line)}th{background:#f1f5f0;color:#607067;font-size:10px;text-transform:uppercase;letter-spacing:.7px}.actions{display:flex;gap:12px}.actions a,.link-danger{color:var(--green);font-size:12px;text-decoration:none;background:none;border:0;cursor:pointer}.link-danger{color:#a9443c}.actions form{margin:0}
+@media(max-width:800px){.topbar{padding:15px 5%;height:auto;align-items:flex-start;flex-direction:column}.topbar nav{gap:16px;flex-wrap:wrap}.hero{padding:40px 7%}.hero-mark{display:none}.grid{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.detail{grid-template-columns:1fr}.detail-image{min-height:260px}.check-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.container{padding:25px 16px 55px}.grid{grid-template-columns:1fr}.stats div,.admin-stats div{padding:15px}.stats strong,.admin-stats strong{font-size:24px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.filters{grid-template-columns:1fr}.filters input{grid-column:auto}.page-heading h1{font-size:35px}}
+
+/* LIVING FOREST BACKGROUND */
+.login-wrap {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(5, 28, 19, .72),
+            rgba(12, 55, 34, .55),
+            rgba(3, 23, 17, .78)
+        ),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85')
+        center / cover no-repeat;
+    background-attachment: fixed;
+}
+
+/* MOVING MIST */
+.login-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(ellipse at 20% 50%,
+            rgba(210, 235, 200, .15), transparent 35%),
+        radial-gradient(ellipse at 80% 40%,
+            rgba(160, 210, 170, .13), transparent 40%);
+
+    filter: blur(35px);
+    animation: forestMist 18s ease-in-out infinite alternate;
+}
+
+/* FOREST LIGHT */
+.login-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        115deg,
+        transparent 20%,
+        rgba(211, 236, 178, .10) 48%,
+        transparent 65%
+    );
+
+    background-size: 250% 100%;
+    animation: sunlight 12s linear infinite;
+}
+
+@keyframes forestMist {
+    0% {
+        transform: translate(-5%, 3%) scale(1);
+    }
+    100% {
+        transform: translate(6%, -4%) scale(1.15);
+    }
+}
+
+@keyframes sunlight {
+    from {
+        background-position: 150% 0;
+    }
+    to {
+        background-position: -150% 0;
+    }
+}
+
+/* FLOATING LEAVES */
+.forest-leaves {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.leaf {
+    position: absolute;
+    bottom: -80px;
+    color: rgba(203, 230, 176, .65);
+    font-size: 25px;
+    animation: leafFloat linear infinite;
+    filter: drop-shadow(0 0 8px rgba(160, 210, 150, .2));
+}
+
+.leaf:nth-child(1) {
+    left: 8%;
+    animation-duration: 16s;
+    font-size: 30px;
+}
+
+.leaf:nth-child(2) {
+    left: 25%;
+    animation-duration: 22s;
+    animation-delay: 3s;
+    font-size: 19px;
+}
+
+.leaf:nth-child(3) {
+    left: 45%;
+    animation-duration: 19s;
+    animation-delay: 7s;
+}
+
+.leaf:nth-child(4) {
+    left: 68%;
+    animation-duration: 24s;
+    animation-delay: 2s;
+    font-size: 32px;
+}
+
+.leaf:nth-child(5) {
+    left: 88%;
+    animation-duration: 18s;
+    animation-delay: 5s;
+}
+
+@keyframes leafFloat {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: .8;
+    }
+    50% {
+        transform: translate(70px, -50vh) rotate(180deg);
+    }
+    100% {
+        transform: translate(-50px, -110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* GLOWING FIREFLIES */
+.fireflies {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.firefly {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #e5f8a6;
+    box-shadow:
+        0 0 8px 3px rgba(216, 245, 144, .55),
+        0 0 22px rgba(216, 245, 144, .35);
+
+    animation: fireflyMove 7s ease-in-out infinite alternate;
+}
+
+.firefly:nth-child(1) {
+    top: 20%;
+    left: 12%;
+    animation-delay: 0s;
+}
+
+.firefly:nth-child(2) {
+    top: 65%;
+    left: 22%;
+    animation-delay: 2s;
+}
+
+.firefly:nth-child(3) {
+    top: 30%;
+    right: 12%;
+    animation-delay: 1s;
+}
+
+.firefly:nth-child(4) {
+    top: 75%;
+    right: 25%;
+    animation-delay: 3s;
+}
+
+.firefly:nth-child(5) {
+    top: 45%;
+    left: 80%;
+    animation-delay: 4s;
+}
+
+@keyframes fireflyMove {
+    0% {
+        transform: translate(0, 0);
+        opacity: .2;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(35px, -45px);
+        opacity: .3;
+    }
+}
+
+/* KEEP LOGIN CARD ABOVE ANIMATIONS */
+.login {
+    position: relative;
+    z-index: 2;
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    .login-wrap::before,
+    .login-wrap::after,
+    .leaf,
+    .firefly {
+        animation: none !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .login-wrap {
+        background-attachment: scroll;
+    }
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.login-wrap {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(5, 25, 18, .65),
+            rgba(5, 20, 15, .82)
+        ),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85')
+        center center / cover no-repeat;
+}
+
+/* Animated mist */
+.login-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            ellipse at 20% 50%,
+            rgba(190, 220, 195, .18),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 80% 40%,
+            rgba(180, 210, 190, .15),
+            transparent 40%
+        );
+
+    animation: mistMove 18s ease-in-out infinite alternate;
+}
+
+@keyframes mistMove {
+    from {
+        transform: translateX(-5%) translateY(0);
+    }
+
+    to {
+        transform: translateX(5%) translateY(-3%);
+    }
+}
+
+/* Keep login card above background */
+.login.panel {
+    position: relative;
+    z-index: 5;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Full-screen floating elements */
+.forest-leaves,
+.fireflies {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Mobile screen support */
+@supports (height: 100dvh) {
+    .login-wrap {
+        height: 100dvh;
+        min-height: 100dvh;
+    }
+}
+
+/* Keep the navigation header separate */
+header,
+.navbar {
+    position: relative;
+    z-index: 100;
+    background: #ffffff !important;
+    color: #173d2b;
+}
+
+/* Forest background starts below the header */
+.login-wrap {
+    position: relative !important;
+    width: 100% !important;
+    min-height: calc(100vh - 75px) !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 40px 20px !important;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(5, 25, 18, .60),
+            rgba(5, 20, 15, .75)
+        ),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85')
+        center center / cover no-repeat !important;
+
+    overflow: hidden;
+    border-radius: 0 !important;
+}
+
+/* Keep login card above the animation */
+.login.panel {
+    position: relative;
+    z-index: 5;
+}
+
+/* =================================
+   ENDEMORA PROFESSIONAL HEADER
+================================= */
+
+header,
+.navbar {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+    min-height: 76px;
+    padding: 0;
+    background: #ffffff !important;
+    border-bottom: 1px solid #dce8df;
+    box-shadow: 0 4px 18px rgba(20, 55, 35, 0.07);
+}
+
+/* Header layout */
+header .container,
+.navbar .container {
+    max-width: 1200px;
+    min-height: 76px;
+    margin: auto;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ENDEMORA branding */
+header .brand,
+.navbar .brand {
+    color: #174b32;
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    transition: .3s ease;
+}
+
+header .brand:hover,
+.navbar .brand:hover {
+    color: #398456;
+}
+
+/* Navigation links */
+header nav a,
+.navbar nav a {
+    display: inline-block;
+    padding: 10px 19px;
+    margin-left: 8px;
+    color: #234a35;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #d5e5d9;
+    border-radius: 8px;
+    transition: all .3s ease;
+}
+
+/* Hover animation */
+header nav a:hover,
+.navbar nav a:hover {
+    background: #245d3c;
+    color: #ffffff;
+    border-color: #245d3c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(36, 93, 60, .18);
+}
+
+/* Active navigation */
+header nav a.active,
+.navbar nav a.active {
+    background: #245d3c;
+    color: #ffffff;
+    border-color: #245d3c;
+}
+
+/* Responsive header */
+@media (max-width: 600px) {
+    header .container,
+    .navbar .container {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    header nav a,
+    .navbar nav a {
+        padding: 8px 12px;
+        margin: 3px;
+        font-size: 12px;
+    }
+}
+
+/* Fix login background edges */
+.login-wrap {
+    position: relative !important;
+
+    width: 100vw !important;
+    max-width: none !important;
+
+    min-height: calc(100vh - 76px) !important;
+    height: calc(100vh - 76px) !important;
+
+    margin: 0 !important;
+    margin-left: calc(50% - 50vw) !important;
+
+    padding: 30px 20px !important;
+    box-sizing: border-box !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    background:
+        linear-gradient(
+            rgba(5, 25, 18, .55),
+            rgba(5, 20, 15, .75)
+        ),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=85')
+        center center / cover no-repeat !important;
+
+    overflow: hidden !important;
+}
+
+/* Remove unwanted page spacing */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Full-width animation layers */
+.forest-leaves,
+.fireflies {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none;
+}
+
+/* Keep login card centered */
+.login.panel {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    max-width: 420px;
+}
