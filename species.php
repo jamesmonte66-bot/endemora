@@ -241,7 +241,7 @@ $totalSpecies = count($species);
         }
 
         /* ========================================
-           NAVIGATION BAR
+           TOP NAVIGATION - ENDEMORA BRAND STYLE
         ======================================== */
 
         .navbar {
@@ -249,96 +249,114 @@ $totalSpecies = count($species);
             top: 0;
             z-index: 9999;
             width: 100%;
-
-            background: #092719 !important;
-            background-color: #092719 !important;
-
-            opacity: 1 !important;
-            filter: none !important;
-
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-
-            border-bottom: 1px solid #244c37;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
+            background: #092719;
+            border: 0;
+            border-bottom: 3px solid #397b4d;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .20);
         }
 
         .nav-container {
-            width: min(1200px, 92%);
+            width: min(1220px, calc(100% - 48px));
             min-height: 72px;
-            margin: auto;
-
+            margin: 0 auto;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 28px;
         }
-
-        /* LOGO */
 
         .nav-logo {
             display: flex;
-            align-items: center;
-            gap: 10px;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            flex-shrink: 0;
+            color: #e4f1e6;
+            text-decoration: none;
+            line-height: 1.15;
+        }
 
-            color: #d5f5dc !important;
-
+        .nav-logo strong {
             font-size: 21px;
             font-weight: 800;
-            letter-spacing: 1.5px;
+            letter-spacing: 2px;
         }
 
-        .logo-icon {
-            font-size: 25px;
+        .nav-logo span {
+            margin-top: 5px;
+            color: #b9cdbd;
+            font-size: 9px;
+            font-weight: 600;
+            letter-spacing: 1px;
         }
-
-        /* NAVIGATION LINKS */
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 7px;
+            justify-content: flex-end;
+            gap: 14px;
+            margin-left: auto;
         }
 
         .nav-links a {
+            min-width: 69px;
+            min-height: 42px;
+            padding: 0 15px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-
-            color: #e0eee3 !important;
-
-            padding: 10px 16px;
-
+            color: #e0eee3;
+            background: transparent;
             border: 1px solid #b6c9bd;
             border-radius: 9px;
-
             font-size: 13px;
             font-weight: 700;
-
-            background: transparent;
-
-            transition:
-                background 0.2s ease,
-                color 0.2s ease,
-                border-color 0.2s ease;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
         }
 
         .nav-links a:hover,
         .nav-links a.active {
-            color: #ffffff !important;
-            background: #1d5032;
-            border-color: #8db99a;
+            color: #ffffff;
+            background: rgba(255, 255, 255, .10);
+            border-color: #d5e7d9;
+            transform: translateY(-1px);
         }
 
-        /* MOBILE MENU BUTTON */
+        .nav-links a.admin-link {
+            color: #e4f3e6;
+            background: #174c32;
+            border-color: #387b51;
+        }
+
+        .nav-links a.admin-link:hover {
+            color: #ffffff;
+            background: #246b43;
+            border-color: #73a982;
+        }
+
+        .nav-links a.logout-link {
+            color: #f2b9bd;
+            background: transparent;
+            border-color: #98545a;
+        }
+
+        .nav-links a.logout-link:hover {
+            color: #ffffff;
+            background: #79383e;
+            border-color: #bd7379;
+        }
 
         .menu-toggle {
             display: none;
-
-            background: transparent;
-            border: none;
-
+            width: 42px;
+            height: 42px;
             color: #ffffff;
-            font-size: 27px;
+            background: transparent;
+            border: 1px solid #b6c9bd;
+            border-radius: 9px;
+            font-size: 23px;
             cursor: pointer;
         }
 
@@ -740,34 +758,31 @@ $totalSpecies = count($species);
 
         }
 
-        @media (max-width: 700px) {
-
+        @media (max-width: 900px) {
             .nav-container {
-                min-height: 65px;
+                min-height: 68px;
+                width: calc(100% - 32px);
             }
 
             .menu-toggle {
-                display: block;
+                display: grid;
+                place-items: center;
+                flex-shrink: 0;
             }
 
             .nav-links {
                 display: none;
-
                 position: absolute;
-                top: 65px;
+                top: 71px;
                 left: 0;
-
                 width: 100%;
-                padding: 15px 4%;
-
-                background: #092719 !important;
-
+                padding: 15px 4% 18px;
+                background: #092719;
                 flex-direction: column;
                 align-items: stretch;
-                gap: 7px;
-
-                border-top: 1px solid #286b43;
-                box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+                gap: 10px;
+                border: 0;
+                box-shadow: 0 8px 15px rgba(0, 0, 0, .3);
             }
 
             .nav-links.show {
@@ -775,9 +790,10 @@ $totalSpecies = count($species);
             }
 
             .nav-links a {
-                text-align: center;
+                width: 100%;
+                min-height: 44px;
+                justify-content: center;
             }
-
         }
 
         @media (max-width: 600px) {
@@ -820,12 +836,11 @@ $totalSpecies = count($species);
 ======================================== -->
 
 <nav class="navbar">
-
     <div class="nav-container">
 
-        <a href="index.php" class="nav-logo">
-            <span class="logo-icon">🌿</span>
-            <span>ENDEMORA</span>
+        <a href="index.php" class="nav-logo" aria-label="ENDEMORA Home">
+            <strong>ENDEMORA</strong>
+            <span>Philippine Endemic Mammals</span>
         </a>
 
         <button
@@ -834,26 +849,19 @@ $totalSpecies = count($species);
             type="button"
             aria-label="Toggle navigation"
             aria-expanded="false"
-        >
-            ☰
-        </button>
+            aria-controls="navLinks"
+        >☰</button>
 
         <div class="nav-links" id="navLinks">
-
             <a href="index.php">Home</a>
-
             <a href="species.php" class="active" aria-current="page">Species</a>
-
             <a href="about.php">About</a>
-
             <a href="contact.php">Contact</a>
-
-            <a href="admin/login.php">Admin Login</a>
-
+            <a href="admin/index.php" class="admin-link">Admin</a>
+            <a href="admin/logout.php" class="logout-link">Logout</a>
         </div>
 
     </div>
-
 </nav>
 
 <!-- ========================================
@@ -1148,24 +1156,26 @@ $totalSpecies = count($species);
 ======================================== -->
 
 <script>
+(() => {
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
 
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
+    if (!menuToggle || !navLinks) return;
 
-if (menuToggle && navLinks) {
-
-    menuToggle.addEventListener('click', function () {
-
+    menuToggle.addEventListener('click', () => {
         const isOpen = navLinks.classList.toggle('show');
-
-        menuToggle.setAttribute('aria-expanded', isOpen);
-
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
         menuToggle.textContent = isOpen ? '✕' : '☰';
-
     });
 
-}
-
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('show');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.textContent = '☰';
+        });
+    });
+})();
 </script>
 
 </body>
